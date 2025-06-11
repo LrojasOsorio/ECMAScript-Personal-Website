@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,600&display=swap');
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  background-image: url('https://www.transparenttextures.com/patterns/vichy.png'); /* textura visible */
+  background-color: #f8f1f9;
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  color: #2d2d2d;
+  line-height: 1.6;
+  padding-bottom: 50px;
+}
+
+
+header {
+  background-color: rgba(80, 0, 20, 0.85); 
+  text-align: center;
+  padding: 2rem;
+  color: #fff0f5;
+  border-bottom: 3px solid #aa4465;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+header span {
+  font-size: 1.3rem;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+
+section article {
+  background-color: rgba(80, 0, 20, 0.6); 
+  margin: 2rem auto;
+  padding: 2rem;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 20px;
+  border: 2px solid rgba(170, 68, 101, 0.6);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 0 20px rgba(170, 68, 101, 0.3);
+}
+
+
+h2, h3 {
+  color: #fce0e6; 
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+hr {
+  border: 1px solid #aa4465;
+  margin: 1rem auto;
+  width: 80%;
+}
+
+p {
+  line-height: 1.7;
+  font-size: 1.2rem;
+  color: #fff0f5; /* texto legible sobre fondo vino */
+}
+
+.tech-logos {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 1rem 0;
+  list-style: none;
+  margin: 0;
+}
+
+.tech-logos li {
+  width: 160px;
+  height: 160px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: transparent;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.tech-logos li:hover {
+  transform: scale(1.1);
+  filter: brightness(0.85);
+}
+
+.tech-logos img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Esto recorta espacio extra y rellena el contenedor */
+  display: block;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input[type="text"],
+input[type="url"],
+textarea {
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #2b0000;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+input[type="submit"] {
+  background-color: #aa4465;
+  color: #fff8f8;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+input[type="submit"]:hover {
+  background-color: #cc3355;
+}
+
+.contenedorTarjetas {
+  background-color: rgba(80, 0, 20, 0.6); /* Fondo vino tinto semitransparente */
+  padding: 2rem;
+  margin: 2rem auto;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 1000px;
+  box-shadow: 0 0 20px rgba(170, 68, 101, 0.3);
+  border: 2px solid rgba(170, 68, 101, 0.5);
+}
+
+.contenedorTarjetas h2 {
+  text-align: center;
+  color: #fce0e6;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Organización de las tarjetas */
+.organizadorTarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Cada tarjeta individual */
+.organizadorTarjetas div {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  width: 280px;
+  padding: 1rem;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.organizadorTarjetas div:hover {
+  transform: scale(1.03);
+}
+
+/* Título dentro de la tarjeta */
+.organizadorTarjetas h2 {
+  font-size: 1.4rem;
+  margin-top: 0;
+  color: #4a001f;
+}
+
+/* Descripción */
+.organizadorTarjetas p {
+  font-size: 1rem;
+  color: #2d2d2d;
+  margin-top: 0.5rem;
+}
+
+/* Imagen */
+.organizadorTarjetas img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 0.5rem;
+}
+
+/* Botón de eliminar */
+.organizadorTarjetas span {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.7rem;
+  background-color: #aa4465;
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.organizadorTarjetas span:hover {
+  background-color: #cc3355;
+}
