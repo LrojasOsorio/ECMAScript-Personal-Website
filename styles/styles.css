@@ -2,7 +2,7 @@
 
 body {
   font-family: 'Cormorant Garamond', serif;
-  background-image: url('https://www.transparenttextures.com/patterns/vichy.png'); /* textura visible */
+  background-image: url('https://www.transparenttextures.com/patterns/vichy.png'); 
   background-color: #f8f1f9;
   background-repeat: repeat;
   background-size: 200px 200px;
@@ -62,7 +62,7 @@ hr {
 p {
   line-height: 1.7;
   font-size: 1.2rem;
-  color: #fff0f5; /* texto legible sobre fondo vino */
+  color: #fff0f5; 
 }
 
 .tech-logos {
@@ -97,7 +97,7 @@ p {
 .tech-logos img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Esto recorta espacio extra y rellena el contenedor */
+  object-fit: cover; 
   display: block;
 }
 
@@ -136,7 +136,7 @@ input[type="submit"]:hover {
 }
 
 .contenedorTarjetas {
-  background-color: rgba(80, 0, 20, 0.6); /* Fondo vino tinto semitransparente */
+  background-color: rgba(80, 0, 20, 0.6);
   padding: 2rem;
   margin: 2rem auto;
   border-radius: 20px;
@@ -153,7 +153,7 @@ input[type="submit"]:hover {
   margin-bottom: 1rem;
 }
 
-/* Organización de las tarjetas */
+
 .organizadorTarjetas {
   display: flex;
   flex-wrap: wrap;
@@ -161,7 +161,7 @@ input[type="submit"]:hover {
   justify-content: center;
 }
 
-/* Cada tarjeta individual */
+
 .organizadorTarjetas div {
   background-color: rgba(255, 255, 255, 0.9);
   border-radius: 15px;
@@ -176,21 +176,21 @@ input[type="submit"]:hover {
   transform: scale(1.03);
 }
 
-/* Título dentro de la tarjeta */
+
 .organizadorTarjetas h2 {
   font-size: 1.4rem;
   margin-top: 0;
   color: #4a001f;
 }
 
-/* Descripción */
+
 .organizadorTarjetas p {
   font-size: 1rem;
   color: #2d2d2d;
   margin-top: 0.5rem;
 }
 
-/* Imagen */
+
 .organizadorTarjetas img {
   width: 100%;
   height: auto;
@@ -198,7 +198,7 @@ input[type="submit"]:hover {
   margin-top: 0.5rem;
 }
 
-/* Botón de eliminar */
+
 .organizadorTarjetas span {
   position: absolute;
   top: 0.5rem;
